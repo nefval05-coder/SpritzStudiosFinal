@@ -1,0 +1,13 @@
+SPRITES DE SPRITZ STUDIOS LISTOS PARA UE5 (convertidos de sus archivos de Aseprite)
+
+Para usar en Paper2D (Extract Sprites -> Grid):
+  T_Tobu_Fly.png      celdas de 32x32, 2 cuadros  -> FB_Tobu_Fly (8 FPS)
+  T_Tobu_All.png      celdas de 32x32, 15 cuadros (todas las animaciones de Tobu)
+  T_Snail_Talk.png    celdas de 64x64, 2 cuadros  -> FB_Snail (3 FPS)
+  T_Trees_BG.png      un solo sprite de 256x240 (fondo; ponlo detras con Y negativo)
+
+Para el menu (UMG, como imagen del boton):
+  T_Btn_Start.png / T_Btn_Resume.png / T_Btn_Quit.png
+  (Si quieres los botones animados, en las hojas T_Lily_*.png las celdas son de 80x48, con 16 cuadros)
+
+Despues de importar: clic derecho -> Sprite Actions -> Apply Paper2D Texture Settings
